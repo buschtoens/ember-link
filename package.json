@@ -103,7 +103,7 @@
     "ember-source": "~7.4.1",
     "ember-route-template": "^1.0.3",
     "eslint": "^10.16.0",
-    "eslint-plugin-ember": "^13.11.6",
+    "eslint-plugin-ember": "^13.11.7",
     "eslint-plugin-qunit": "^8.2.6",
     "p-defer": "^4.0.1",
     "prettier": "^3.10.1",
