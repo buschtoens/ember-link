@@ -106,7 +106,7 @@ importers:
         specifier: ^10.16.0
         version: 10.16.0
       eslint-plugin-ember:
-        specifier: ^13.11.6
+        specifier: ^13.11.7
         version: 13.11.7(@babel/eslint-parser@7.29.13(@babel/core@7.29.0)(eslint@10.16.0))(@typescript-eslint/parser@8.72.1(eslint@10.16.0)(typescript@6.0.3))(eslint@10.16.0)(typescript@6.0.3)
       eslint-plugin-qunit:
         specifier: ^8.2.6
