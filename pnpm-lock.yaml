@@ -43,7 +43,7 @@ importers:
         specifier: ^5.8.1
         version: 5.8.1(@babel/core@7.29.0)(@glint/template@1.7.3)
       '@embroider/addon-dev':
-        specifier: ^8.5.2
+        specifier: ^8.5.3
         version: 8.6.0(@glint/template@1.7.3)(rollup@4.59.1)
       '@embroider/compat':
         specifier: ^4.1.30
