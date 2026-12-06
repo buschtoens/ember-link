@@ -76,8 +76,8 @@ importers:
         specifier: ^1.2.3
         version: 1.2.3(prettier@3.10.1)
       '@rollup/plugin-babel':
-        specifier: ^7.1.0
-        version: 7.1.0(@babel/core@7.29.0)(rollup@4.59.1)
+        specifier: ^7.2.0
+        version: 7.2.0(@babel/core@7.29.0)(rollup@4.59.1)
       '@types/qunit':
         specifier: ^2.19.14
         version: 2.19.14
@@ -1814,13 +1814,13 @@ packages:
   '@rolldown/pluginutils@1.0.0-rc.12':
     resolution: {integrity: sha512-HHMwmarRKvoFsJorqYlFeFRzXZqCt2ETQlEDOb9aqssrnVBB1/+xgTGtuTrIk5vzLNX1MjMtTf7W9z3tsSbrxw==}
 
-  '@rollup/plugin-babel@7.1.0':
-    resolution: {integrity: sha512-h9Y+xYha6p4wKO+FwdiPIkE+eIYCm8MzZPpX1iARIoFBnmKP9CnpT1p9dDf/DTFm6fyN8PmuLyRI5qZgchnitw==}
+  '@rollup/plugin-babel@7.2.0':
+    resolution: {integrity: sha512-phEbG5me6rvdajoAMOioEpBbFIWK2ch8vXrO+JcKKlD/2EV8i7esKlUm2fA3YuKg92D8tV1AxEFIa9iiIq/sXw==}
     engines: {node: '>=14.0.0'}
     peerDependencies:
       '@babel/core': ^7.0.0
       '@types/babel__core': ^7.1.9
-      rollup: ^2.0.0||^3.0.0||^4.0.0
+      rollup: ^2.78.0||^3.0.0||^4.0.0||^5.0.0
     peerDependenciesMeta:
       '@types/babel__core':
         optional: true
@@ -7901,7 +7901,7 @@ snapshots:
 
   '@rolldown/pluginutils@1.0.0-rc.12': {}
 
-  '@rollup/plugin-babel@7.1.0(@babel/core@7.29.0)(rollup@4.59.1)':
+  '@rollup/plugin-babel@7.2.0(@babel/core@7.29.0)(rollup@4.59.1)':
     dependencies:
       '@babel/core': 7.29.0
       '@babel/helper-module-imports': 7.29.17
