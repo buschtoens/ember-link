@@ -109,7 +109,7 @@
     "prettier": "^3.10.1",
     "qunit": "^3.0.0",
     "qunit-dom": "^3.6.0",
-    "sinon": "^21.1.2",
+    "sinon": "^22.1.0",
     "release-plan": "^0.20.1",
     "rollup": "^4.59.1",
     "testem": "^3.21.5",
