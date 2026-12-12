@@ -43,17 +43,17 @@ importers:
         specifier: ^5.8.1
         version: 5.8.1(@babel/core@7.29.0)(@glint/template@1.7.3)
       '@embroider/addon-dev':
-        specifier: ^8.5.3
+        specifier: ^8.6.0
         version: 8.6.0(@glint/template@1.7.3)(rollup@4.59.1)
       '@embroider/compat':
         specifier: ^4.1.30
-        version: 4.1.30(@embroider/core@4.6.10(@glint/template@1.7.3))(@glint/template@1.7.3)
+        version: 4.1.30(@embroider/core@4.6.11(@glint/template@1.7.3))(@glint/template@1.7.3)
       '@embroider/core':
-        specifier: ^4.6.10
-        version: 4.6.10(@glint/template@1.7.3)
+        specifier: ^4.6.11
+        version: 4.6.11(@glint/template@1.7.3)
       '@embroider/vite':
-        specifier: ^1.8.2
-        version: 1.8.3(@babel/core@7.29.0)(@embroider/core@4.6.10(@glint/template@1.7.3))(@glint/template@1.7.3)(vite@8.0.3(@emnapi/core@1.10.0)(@emnapi/runtime@1.10.0)(@types/node@24.3.1)(esbuild@0.27.2)(terser@5.44.0)(yaml@2.9.1))
+        specifier: ^1.8.3
+        version: 1.8.3(@babel/core@7.29.0)(@embroider/core@4.6.11(@glint/template@1.7.3))(@glint/template@1.7.3)(vite@8.0.3(@emnapi/core@1.10.0)(@emnapi/runtime@1.10.0)(@types/node@24.3.1)(esbuild@0.27.2)(terser@5.44.0)(yaml@2.9.1))
       '@glimmer/component':
         specifier: ^2.2.1
         version: 2.2.1
@@ -98,10 +98,10 @@ importers:
         version: 1.0.3
       ember-sinon-qunit:
         specifier: ^7.5.0
-        version: 7.5.0(@babel/core@7.29.0)(ember-source@7.4.1(@glimmer/component@2.2.1))(qunit@3.0.0)(sinon@22.1.0)
+        version: 7.5.0(@babel/core@7.29.0)(ember-source@7.4.2(@glimmer/component@2.2.1))(qunit@3.0.0)(sinon@22.1.0)
       ember-source:
-        specifier: ~7.4.1
-        version: 7.4.1(@glimmer/component@2.2.1)
+        specifier: ~7.4.2
+        version: 7.4.2(@glimmer/component@2.2.1)
       eslint:
         specifier: ^10.16.0
         version: 10.16.0
@@ -915,8 +915,8 @@ packages:
     peerDependencies:
       '@embroider/core': ^4.6.10
 
-  '@embroider/core@4.6.10':
-    resolution: {integrity: sha512-brgR9HIswY924zzFpORWd+g97tk8XFvILd3pf0GniVMBmoblsPRvlGG2K+yDAHMQm3ike1alrhUQTwoWrx/+RA==}
+  '@embroider/core@4.6.11':
+    resolution: {integrity: sha512-jEbzgoeQUnf2f4jhCEVn6nX0fMBLp2yDfg09ejO7q8flWYlF8cEO97xfIbU9KMd80RKvvtuenxjQl7DDCHA46g==}
     engines: {node: '>= 20.19.*'}
 
   '@embroider/macros@1.21.4':
@@ -3316,8 +3316,8 @@ packages:
       qunit: ^2.0.0
       sinon: '>=15.0.3'
 
-  ember-source@7.4.1:
-    resolution: {integrity: sha512-fjRkrRPT9RsPv9pCevSJfRfJsBlJpTapT+p74ShtoPwEgoJG5OclT8/RXP/iu0gVLMvsD7RuTy4RxltlMEP6Ug==}
+  ember-source@7.4.2:
+    resolution: {integrity: sha512-kYRAtXro5XDFzqKAXFHEYtzi2cBDzpqb4pD5asLfwhk19gXfxokEER+x6Lob0JACtmNYpP9vKR2f9yLi6dbc8g==}
     engines: {node: '>= 20.19'}
     peerDependencies:
       '@glimmer/component': '>= 1.1.2'
@@ -7038,7 +7038,7 @@ snapshots:
 
   '@embroider/addon-dev@8.6.0(@glint/template@1.7.3)(rollup@4.59.1)':
     dependencies:
-      '@embroider/core': 4.6.10(@glint/template@1.7.3)
+      '@embroider/core': 4.6.11(@glint/template@1.7.3)
       '@rollup/pluginutils': 5.3.0(rollup@4.59.1)
       content-tag: 4.2.1
       execa: 5.1.1
@@ -7067,7 +7067,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@embroider/compat@4.1.30(@embroider/core@4.6.10(@glint/template@1.7.3))(@glint/template@1.7.3)':
+  '@embroider/compat@4.1.30(@embroider/core@4.6.11(@glint/template@1.7.3))(@glint/template@1.7.3)':
     dependencies:
       '@babel/code-frame': 7.29.17
       '@babel/core': 7.29.0
@@ -7078,7 +7078,7 @@ snapshots:
       '@babel/preset-env': 7.28.3(@babel/core@7.29.0)
       '@babel/runtime': 7.29.19
       '@babel/traverse': 7.29.17
-      '@embroider/core': 4.6.10(@glint/template@1.7.3)
+      '@embroider/core': 4.6.11(@glint/template@1.7.3)
       '@embroider/macros': 1.21.4(@glint/template@1.7.3)
       '@types/babel__code-frame': 7.0.6
       assert-never: 1.4.0
@@ -7120,7 +7120,7 @@ snapshots:
       - supports-color
       - utf-8-validate
 
-  '@embroider/core@4.6.10(@glint/template@1.7.3)':
+  '@embroider/core@4.6.11(@glint/template@1.7.3)':
     dependencies:
       '@babel/core': 7.29.0
       '@babel/parser': 7.29.17
@@ -7194,9 +7194,9 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@embroider/vite@1.8.3(@babel/core@7.29.0)(@embroider/core@4.6.10(@glint/template@1.7.3))(@glint/template@1.7.3)(vite@8.0.3(@emnapi/core@1.10.0)(@emnapi/runtime@1.10.0)(@types/node@24.3.1)(esbuild@0.27.2)(terser@5.44.0)(yaml@2.9.1))':
+  '@embroider/vite@1.8.3(@babel/core@7.29.0)(@embroider/core@4.6.11(@glint/template@1.7.3))(@glint/template@1.7.3)(vite@8.0.3(@emnapi/core@1.10.0)(@emnapi/runtime@1.10.0)(@types/node@24.3.1)(esbuild@0.27.2)(terser@5.44.0)(yaml@2.9.1))':
     dependencies:
-      '@embroider/core': 4.6.10(@glint/template@1.7.3)
+      '@embroider/core': 4.6.11(@glint/template@1.7.3)
       '@embroider/macros': 1.21.4(@glint/template@1.7.3)
       '@embroider/reverse-exports': 0.2.0
       assert-never: 1.4.0
@@ -9403,19 +9403,19 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  ember-sinon-qunit@7.5.0(@babel/core@7.29.0)(ember-source@7.4.1(@glimmer/component@2.2.1))(qunit@3.0.0)(sinon@22.1.0):
+  ember-sinon-qunit@7.5.0(@babel/core@7.29.0)(ember-source@7.4.2(@glimmer/component@2.2.1))(qunit@3.0.0)(sinon@22.1.0):
     dependencies:
       '@embroider/addon-shim': 1.10.2
       '@types/sinon': 17.0.4
       decorator-transforms: 2.3.0(@babel/core@7.29.0)
-      ember-source: 7.4.1(@glimmer/component@2.2.1)
+      ember-source: 7.4.2(@glimmer/component@2.2.1)
       qunit: 3.0.0
       sinon: 22.1.0
     transitivePeerDependencies:
       - '@babel/core'
       - supports-color
 
-  ember-source@7.4.1(@glimmer/component@2.2.1):
+  ember-source@7.4.2(@glimmer/component@2.2.1):
     dependencies:
       '@babel/core': 7.29.0
       '@embroider/addon-shim': 1.10.2
