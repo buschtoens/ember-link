@@ -22,17 +22,17 @@ importers:
         specifier: ^7.29.0
         version: 7.29.0
       '@babel/eslint-parser':
-        specifier: ^7.29.17
-        version: 7.29.17(@babel/core@7.29.0)(eslint@10.17.0)
+        specifier: ^7.29.20
+        version: 7.29.20(@babel/core@7.29.0)(eslint@10.17.0)
       '@babel/plugin-transform-typescript':
-        specifier: ^7.29.19
+        specifier: ^7.29.20
         version: 7.29.20(@babel/core@7.29.0)
       '@babel/preset-typescript':
         specifier: ^7.29.17
         version: 7.29.17(@babel/core@7.29.0)
       '@babel/runtime':
-        specifier: ^7.29.19
-        version: 7.29.19
+        specifier: ^7.29.20
+        version: 7.29.20
       '@ember/app-tsconfig':
         specifier: ^2.1.0
         version: 2.1.0
@@ -71,7 +71,7 @@ importers:
         version: 1.7.3
       '@gossi/config-eslint':
         specifier: ^1.5.0
-        version: 1.5.0(@babel/eslint-parser@7.29.17(@babel/core@7.29.0)(eslint@10.17.0))(@babel/plugin-proposal-decorators@7.28.0(@babel/core@7.29.0))(@types/eslint@9.6.1)(@typescript-eslint/utils@8.72.1(eslint@10.17.0)(typescript@6.0.3))(eslint-plugin-ember@13.11.12(@babel/eslint-parser@7.29.17(@babel/core@7.29.0)(eslint@10.17.0))(@typescript-eslint/parser@8.72.1(eslint@10.17.0)(typescript@6.0.3))(eslint@10.17.0)(typescript@6.0.3))(eslint-plugin-qunit@8.2.6(eslint@10.17.0))(eslint@10.17.0)(prettier@3.10.2)(ts-declaration-location@1.0.7(typescript@6.0.3))(typescript@6.0.3)
+        version: 1.5.0(@babel/eslint-parser@7.29.20(@babel/core@7.29.0)(eslint@10.17.0))(@babel/plugin-proposal-decorators@7.28.0(@babel/core@7.29.0))(@types/eslint@9.6.1)(@typescript-eslint/utils@8.72.1(eslint@10.17.0)(typescript@6.0.3))(eslint-plugin-ember@13.11.12(@babel/eslint-parser@7.29.20(@babel/core@7.29.0)(eslint@10.17.0))(@typescript-eslint/parser@8.72.1(eslint@10.17.0)(typescript@6.0.3))(eslint@10.17.0)(typescript@6.0.3))(eslint-plugin-qunit@8.2.6(eslint@10.17.0))(eslint@10.17.0)(prettier@3.10.2)(ts-declaration-location@1.0.7(typescript@6.0.3))(typescript@6.0.3)
       '@gossi/config-prettier':
         specifier: ^1.2.3
         version: 1.2.3(prettier@3.10.2)
@@ -107,7 +107,7 @@ importers:
         version: 10.17.0
       eslint-plugin-ember:
         specifier: ^13.11.12
-        version: 13.11.12(@babel/eslint-parser@7.29.17(@babel/core@7.29.0)(eslint@10.17.0))(@typescript-eslint/parser@8.72.1(eslint@10.17.0)(typescript@6.0.3))(eslint@10.17.0)(typescript@6.0.3)
+        version: 13.11.12(@babel/eslint-parser@7.29.20(@babel/core@7.29.0)(eslint@10.17.0))(@typescript-eslint/parser@8.72.1(eslint@10.17.0)(typescript@6.0.3))(eslint@10.17.0)(typescript@6.0.3)
       eslint-plugin-qunit:
         specifier: ^8.2.6
         version: 8.2.6(eslint@10.17.0)
@@ -247,8 +247,8 @@ packages:
     resolution: {integrity: sha512-CGOfOJqWjg2qW/Mb6zNsDm+u5vFQ8DxXfbM09z69p5Z6+mE1ikP2jUXw+j42Pf1XTYED2Rni5f95npYeuwMDQA==}
     engines: {node: '>=6.9.0'}
 
-  '@babel/eslint-parser@7.29.17':
-    resolution: {integrity: sha512-sJGKbE6JM6uJ89ISu/CElYDl1p1Ix3AMkH22iMlLhsPINmVIBxNLgTjQvGahCB0rTuzuH07M2LbHklVxFet9Qw==}
+  '@babel/eslint-parser@7.29.20':
+    resolution: {integrity: sha512-sGXWCjbl+EQqjZEiZ2td/8ENPf9gKDKWkBMYMK359KP4f3e2fDjmXoHI0bBQNGsgYVnGe3pmku8A5pMOxFpwag==}
     engines: {node: ^10.13.0 || ^12.13.0 || >=14.0.0}
     peerDependencies:
       '@babel/core': ^7.11.0
@@ -802,8 +802,8 @@ packages:
   '@babel/runtime@7.12.18':
     resolution: {integrity: sha512-BogPQ7ciE6SYAUPtlm9tWbgI9+2AgqSam6QivMgXgAT+fKbgppaj4ZX15MHeLC1PVF5sNk70huBu20XxWOs8Cg==}
 
-  '@babel/runtime@7.29.19':
-    resolution: {integrity: sha512-+JezpAGYSxs8/Yd+4fNxF/LkLzqd/YXn6RGpTsU4peX1EhXkUUYJ/A4fgEDh74BRCaznV/1jaN7ovUS+xN/Hbg==}
+  '@babel/runtime@7.29.20':
+    resolution: {integrity: sha512-Q7uQeXR2XfuvErVZpkPQR71QDIuQ7jNCDgERD8JWLWyREcNj3MGHnt8DMstJPlCnwx5SwNcDsg7ZB/5GqcW+LQ==}
     engines: {node: '>=6.9.0'}
 
   '@babel/template@7.29.17':
@@ -6225,7 +6225,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@babel/eslint-parser@7.29.17(@babel/core@7.29.0)(eslint@10.17.0)':
+  '@babel/eslint-parser@7.29.20(@babel/core@7.29.0)(eslint@10.17.0)':
     dependencies:
       '@babel/core': 7.29.0
       '@nicolo-ribaudo/eslint-scope-5-internals': 5.1.1-v1
@@ -6938,7 +6938,7 @@ snapshots:
     dependencies:
       regenerator-runtime: 0.13.11
 
-  '@babel/runtime@7.29.19': {}
+  '@babel/runtime@7.29.20': {}
 
   '@babel/template@7.29.17':
     dependencies:
@@ -7090,7 +7090,7 @@ snapshots:
       '@babel/plugin-syntax-typescript': 7.29.17(@babel/core@7.29.0)
       '@babel/plugin-transform-runtime': 7.28.3(@babel/core@7.29.0)
       '@babel/preset-env': 7.28.3(@babel/core@7.29.0)
-      '@babel/runtime': 7.29.19
+      '@babel/runtime': 7.29.20
       '@babel/traverse': 7.29.20
       '@embroider/core': 4.6.11(@glint/template@1.7.3)
       '@embroider/macros': 1.21.4(@glint/template@1.7.3)
@@ -7513,14 +7513,14 @@ snapshots:
 
   '@glint/template@1.7.3': {}
 
-  '@gossi/config-eslint@1.5.0(@babel/eslint-parser@7.29.17(@babel/core@7.29.0)(eslint@10.17.0))(@babel/plugin-proposal-decorators@7.28.0(@babel/core@7.29.0))(@types/eslint@9.6.1)(@typescript-eslint/utils@8.72.1(eslint@10.17.0)(typescript@6.0.3))(eslint-plugin-ember@13.11.12(@babel/eslint-parser@7.29.17(@babel/core@7.29.0)(eslint@10.17.0))(@typescript-eslint/parser@8.72.1(eslint@10.17.0)(typescript@6.0.3))(eslint@10.17.0)(typescript@6.0.3))(eslint-plugin-qunit@8.2.6(eslint@10.17.0))(eslint@10.17.0)(prettier@3.10.2)(ts-declaration-location@1.0.7(typescript@6.0.3))(typescript@6.0.3)':
+  '@gossi/config-eslint@1.5.0(@babel/eslint-parser@7.29.20(@babel/core@7.29.0)(eslint@10.17.0))(@babel/plugin-proposal-decorators@7.28.0(@babel/core@7.29.0))(@types/eslint@9.6.1)(@typescript-eslint/utils@8.72.1(eslint@10.17.0)(typescript@6.0.3))(eslint-plugin-ember@13.11.12(@babel/eslint-parser@7.29.20(@babel/core@7.29.0)(eslint@10.17.0))(@typescript-eslint/parser@8.72.1(eslint@10.17.0)(typescript@6.0.3))(eslint@10.17.0)(typescript@6.0.3))(eslint-plugin-qunit@8.2.6(eslint@10.17.0))(eslint@10.17.0)(prettier@3.10.2)(ts-declaration-location@1.0.7(typescript@6.0.3))(typescript@6.0.3)':
     dependencies:
       '@eslint/js': 10.0.1(eslint@10.17.0)
       '@stylistic/eslint-plugin': 6.1.0(eslint@10.17.0)
       eslint: 10.17.0
       eslint-config-prettier: 10.1.8(eslint@10.17.0)
       eslint-import-resolver-typescript: 4.4.4(eslint-plugin-import-x@4.16.1(@typescript-eslint/utils@8.72.1(eslint@10.17.0)(typescript@6.0.3))(eslint@10.17.0))(eslint@10.17.0)
-      eslint-plugin-decorator-position: 6.0.0(@babel/eslint-parser@7.29.17(@babel/core@7.29.0)(eslint@10.17.0))(eslint@10.17.0)
+      eslint-plugin-decorator-position: 6.0.0(@babel/eslint-parser@7.29.20(@babel/core@7.29.0)(eslint@10.17.0))(eslint@10.17.0)
       eslint-plugin-import-x: 4.16.1(@typescript-eslint/utils@8.72.1(eslint@10.17.0)(typescript@6.0.3))(eslint@10.17.0)
       eslint-plugin-json: 4.0.1
       eslint-plugin-n: 18.5.0(eslint@10.17.0)(ts-declaration-location@1.0.7(typescript@6.0.3))(typescript@6.0.3)
@@ -7530,9 +7530,9 @@ snapshots:
       globals: 17.14.0
       typescript-eslint: 8.72.1(eslint@10.17.0)(typescript@6.0.3)
     optionalDependencies:
-      '@babel/eslint-parser': 7.29.17(@babel/core@7.29.0)(eslint@10.17.0)
+      '@babel/eslint-parser': 7.29.20(@babel/core@7.29.0)(eslint@10.17.0)
       '@babel/plugin-proposal-decorators': 7.28.0(@babel/core@7.29.0)
-      eslint-plugin-ember: 13.11.12(@babel/eslint-parser@7.29.17(@babel/core@7.29.0)(eslint@10.17.0))(@typescript-eslint/parser@8.72.1(eslint@10.17.0)(typescript@6.0.3))(eslint@10.17.0)(typescript@6.0.3)
+      eslint-plugin-ember: 13.11.12(@babel/eslint-parser@7.29.20(@babel/core@7.29.0)(eslint@10.17.0))(@typescript-eslint/parser@8.72.1(eslint@10.17.0)(typescript@6.0.3))(eslint@10.17.0)(typescript@6.0.3)
       eslint-plugin-qunit: 8.2.6(eslint@10.17.0)
     transitivePeerDependencies:
       - '@types/eslint'
@@ -9372,7 +9372,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  ember-eslint-parser@0.16.1(@babel/eslint-parser@7.29.17(@babel/core@7.29.0)(eslint@10.17.0))(@typescript-eslint/parser@8.72.1(eslint@10.17.0)(typescript@6.0.3))(typescript@6.0.3):
+  ember-eslint-parser@0.16.1(@babel/eslint-parser@7.29.20(@babel/core@7.29.0)(eslint@10.17.0))(@typescript-eslint/parser@8.72.1(eslint@10.17.0)(typescript@6.0.3))(typescript@6.0.3):
     dependencies:
       '@glimmer/syntax': 0.97.0
       '@typescript-eslint/tsconfig-utils': 8.72.1(typescript@6.0.3)
@@ -9383,7 +9383,7 @@ snapshots:
       mathml-tag-names: 4.0.0
       svg-tags: 1.0.0
     optionalDependencies:
-      '@babel/eslint-parser': 7.29.17(@babel/core@7.29.0)(eslint@10.17.0)
+      '@babel/eslint-parser': 7.29.20(@babel/core@7.29.0)(eslint@10.17.0)
       '@typescript-eslint/parser': 8.72.1(eslint@10.17.0)(typescript@6.0.3)
     transitivePeerDependencies:
       - typescript
@@ -9610,7 +9610,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  eslint-plugin-decorator-position@6.0.0(@babel/eslint-parser@7.29.17(@babel/core@7.29.0)(eslint@10.17.0))(eslint@10.17.0):
+  eslint-plugin-decorator-position@6.0.0(@babel/eslint-parser@7.29.20(@babel/core@7.29.0)(eslint@10.17.0))(eslint@10.17.0):
     dependencies:
       '@babel/core': 7.29.0
       '@babel/plugin-proposal-decorators': 7.28.0(@babel/core@7.29.0)
@@ -9619,18 +9619,18 @@ snapshots:
       eslint: 10.17.0
       snake-case: 3.0.4
     optionalDependencies:
-      '@babel/eslint-parser': 7.29.17(@babel/core@7.29.0)(eslint@10.17.0)
+      '@babel/eslint-parser': 7.29.20(@babel/core@7.29.0)(eslint@10.17.0)
     transitivePeerDependencies:
       - supports-color
 
-  eslint-plugin-ember@13.11.12(@babel/eslint-parser@7.29.17(@babel/core@7.29.0)(eslint@10.17.0))(@typescript-eslint/parser@8.72.1(eslint@10.17.0)(typescript@6.0.3))(eslint@10.17.0)(typescript@6.0.3):
+  eslint-plugin-ember@13.11.12(@babel/eslint-parser@7.29.20(@babel/core@7.29.0)(eslint@10.17.0))(@typescript-eslint/parser@8.72.1(eslint@10.17.0)(typescript@6.0.3))(eslint@10.17.0)(typescript@6.0.3):
     dependencies:
       '@ember-data/rfc395-data': 0.0.4
       aria-query: 5.3.2
       axobject-query: 4.1.0
       css-tree: 3.1.0
       editorconfig: 3.0.2
-      ember-eslint-parser: 0.16.1(@babel/eslint-parser@7.29.17(@babel/core@7.29.0)(eslint@10.17.0))(@typescript-eslint/parser@8.72.1(eslint@10.17.0)(typescript@6.0.3))(typescript@6.0.3)
+      ember-eslint-parser: 0.16.1(@babel/eslint-parser@7.29.20(@babel/core@7.29.0)(eslint@10.17.0))(@typescript-eslint/parser@8.72.1(eslint@10.17.0)(typescript@6.0.3))(typescript@6.0.3)
       ember-rfc176-data: 0.3.18
       eslint: 10.17.0
       eslint-utils: 3.0.0(eslint@10.17.0)
