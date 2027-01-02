@@ -127,7 +127,7 @@ importers:
         specifier: ^0.20.1
         version: 0.20.1
       rollup:
-        specifier: ^5.1.0
+        specifier: ^5.2.1
         version: 5.2.1
       sinon:
         specifier: ^22.1.0
